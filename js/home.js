@@ -1,15 +1,12 @@
-//ARRAY TEAM ROMERO USERS
 let items = [
-    { name: "Guantes Venom" },
-    { name: "Short de MCGregor" },
-    { name: "Guantes de MMA" },
-    { name: "Guantes Firmados por Romero"}
+    { name: "Saco de Sparring" },
+    { name: "Guantes de Boxeo" }
 ];
 
 let jsonData = JSON.stringify(items);
 let editIndex = -1;
 
-// CREATE
+// CREATE & UPDATE
 function addItem() {
     const input = document.getElementById("text-input");
     const text = input.value.trim();
@@ -33,7 +30,7 @@ function addItem() {
     document.getElementById("items-container").innerHTML = "";
 }
 
-// READ 
+// READ (only shows when button is clicked)
 function readItems() {
     const filter = document.getElementById("text-input").value.trim().toLowerCase();
     const container = document.getElementById("items-container");
@@ -54,14 +51,14 @@ function readItems() {
     container.innerHTML = html;
 }
 
-//UPDATE
+// Prepare UPDATE
 function modItem(index) {
     document.getElementById("text-input").value = items[index].name;
     editIndex = index;
     document.getElementById("btn-add").innerText = "Save Mod";
 }
 
-// DELETE 
+// DELETE (card Cancel button)
 function deleteItem(index) {
     items.splice(index, 1);
     jsonData = JSON.stringify(items);
@@ -69,7 +66,7 @@ function deleteItem(index) {
     readItems();
 }
 
-// CANCEL
+// CANCEL (top button: clears input, resets edit, hides cards)
 function cancelAction() {
     document.getElementById("text-input").value = "";
     editIndex = -1;

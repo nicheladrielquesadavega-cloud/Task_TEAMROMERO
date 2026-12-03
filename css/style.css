@@ -133,7 +133,7 @@ button {
 }
 
 #btn-add {
-    background-color: #2ecc71;
+    background-color: rgb(1, 49, 12);
     color: white;
 }
 
@@ -544,9 +544,7 @@ h2 {
 }
 
 /*END3SECTION*/
-
-
-
+/*FORO*/
 
 
 
@@ -560,6 +558,7 @@ footer {
   align-items: center;
   background-color: rgb(1, 49, 12);
   height: 150px;
+  margin:0%;
 }
 
 .text-footer {
